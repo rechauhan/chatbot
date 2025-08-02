@@ -1,0 +1,15 @@
+Bank Policy: Customer Complaint Handling
+
+1. All complaints must be acknowledged within 24 hours of receipt.
+2. Resolution must be provided within 7 working days for standard issues.
+3. If the complaint involves unauthorized transactions, the customer must be refunded within 10 working days after verification.
+4. Escalation to Tier 2 support is required if the complaint involves more than ₹50,000.
+5. Communication must be clear, respectful, and documented.
+
+Prohibited phrases in customer communication:
+- "We cannot help you"
+- "This is not our responsibility"
+
+Required phrases:
+- "We apologize for the inconvenience"
+- "Your concern is important to us"

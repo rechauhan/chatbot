@@ -1,0 +1,12 @@
+Standard Operating Procedure: Complaint Resolution
+
+Step 1: Acknowledge complaint via email or SMS within 24 hours.
+Step 2: Categorize complaint (e.g., transaction issue, service failure, fraud).
+Step 3: Retrieve relevant policy and regulatory documents.
+Step 4: Investigate and document findings.
+Step 5: Respond to customer with resolution and next steps.
+Step 6: If unresolved, escalate to Tier 2 or grievance officer.
+
+Templates:
+- Acknowledgment: "Thank you for contacting us. We are reviewing your concern."
+- Resolution: "Based on our investigation, we have initiated a refund of ₹{amount}."
